@@ -95,12 +95,15 @@ th {
 }
 
 /* Hobbies and goals section */
-.interest-layout {
+.interests-layout {
     display: flex;
     flex-wrap: wrap;
     gap: 18px;
 }
 
+.interest-column {
+    flex: 1 1 180px;
+}
 .interest-column ul,.interest-column ol 
 {
     padding-left: 20px;
