@@ -1,0 +1,198 @@
+
+* {
+    box-sizing: border-box;
+    font-family: Arial;
+    line-height: 1.5;
+}
+
+/* name , introduction and links all inside the navy blue box */
+top {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 14px 12px 8px;
+    background-color: #203d63;
+    color: white;
+    text-align: center;
+}
+
+top h1,top p
+{
+    color: white;
+}
+
+body {
+    margin: 0;
+    padding: 18px 12px;
+    background-color: #f1f4f8;
+    color: #333333;
+    
+}
+
+/* Navigation section*/
+nav {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 8px 10px 18px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    background-color: #203d63;
+}
+
+nav a {
+    padding: 4px 5px;
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #d5e4f7;
+    text-decoration: underline;
+}
+
+/* Main content section */
+main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 12px;
+    background-color: #edf2f8;
+}
+
+h2 {
+    margin: 0 0 12px;
+    color: #29496f;
+    font-size: 19px;
+}
+
+h3 {
+    margin: 12px 0 8px;
+    color: #29496f;
+    font-size: 15px;
+}
+
+/* Education table */
+table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+    background-color: white;
+    font-size: 12px;
+}
+
+th,td {
+    padding: 7px 6px;
+    border: 1px solid #d2d2d2;
+    text-align: left;
+}
+
+th {
+ background-color: #203d63;
+    color: white;
+}
+
+/* Hobbies and goals section */
+.interest-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.interest-column ul,.interest-column ol 
+{
+    padding-left: 20px;
+}
+
+
+/* Contact form */
+form label {
+    display: inline-block;
+    margin-bottom: 4px;
+}
+
+form input[type="text"],form input[type="email"],form input[type="tel"],form select,form textarea
+{
+    width: 100%;
+    padding: 8px;
+    margin: 3px 0 12px;
+    border: 1px solid #c9cdd2;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+form input:focus,form select:focus,form textarea:focus
+{
+    outline: none;
+    border-color: #315f91;
+    box-shadow: 0 0 0 2px #dce8f5;
+}
+
+fieldset {
+    margin: 5px 0 12px;
+    padding: 8px;
+    border: 1px solid #c9cdd2;
+    border-radius: 4px;
+}
+
+fieldset label {
+    margin-right: 8px;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+button {
+    padding: 7px 17px;
+    border: none;
+    border-radius: 4px;
+    background-color: #203d63;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #365b85;
+}
+
+/* Footer */
+footer {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 12px;
+    background-color: #dce6f4;
+    text-align: center;
+    font-size: 12px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* for Smaller screens like movile or tablet */
+@media (max-width: 650px) {
+    body {
+        padding: 0;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+
+    .interests-layout {
+        gap: 10px;
+    }
+}
+
+
+
